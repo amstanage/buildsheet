@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BuildSheet — Car Build Showcase</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <div class="nav__logo">
+        <div class="nav__logo-icon">BS</div>
+        BuildSheet
+      </div>
+      <div class="nav__links">
+        <a class="nav__link active" data-view="explore" href="#explore">Explore</a>
+        <a class="nav__link" data-view="garage" href="#garage">My Garage</a>
+      </div>
+      <div class="nav__actions">
+        <button class="nav__btn nav__btn--primary" id="nav-create">+ Create</button>
+        <div class="nav__avatar" id="nav-avatar">A</div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Filter Bar -->
+  <div class="filter-bar" id="filter-bar">
+    <div class="filter-bar__inner" id="filter-tags"></div>
+  </div>
+
+  <!-- Views -->
+  <div id="view-explore" class="view active"></div>
+  <div id="view-build" class="view"></div>
+  <div id="view-garage" class="view"></div>
+
+  <!-- Editor Modal -->
+  <div id="editor-modal" class="editor-modal"></div>
+
+  <!-- Floating Action Button -->
+  <button class="fab" id="fab">+</button>
+
+  <!-- Scripts (order matters) -->
+  <script src="js/mock-data.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/views/explore.js"></script>
+  <script src="js/views/build.js"></script>
+  <script src="js/views/garage.js"></script>
+  <script src="js/views/editor.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

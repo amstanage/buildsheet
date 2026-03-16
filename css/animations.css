@@ -1,0 +1,150 @@
+/* ============================================
+   BuildSheet — Animations & Keyframes
+   Entrance animations, hover effects,
+   stat bar fills, and utility classes
+   ============================================ */
+
+/* ---- fadeIn ---- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ---- fadeInUp — cards entering the viewport ---- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---- fadeInScale ---- */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ---- slideInUp — modals rising from bottom ---- */
+@keyframes slideInUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* ---- slideInRight ---- */
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ---- shimmer — card hover shine effect ---- */
+@keyframes shimmer {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(200%);
+  }
+}
+
+/* ---- statBarFill — animated stat bar width ---- */
+@keyframes statBarFill {
+  from {
+    width: 0;
+  }
+  to {
+    width: var(--target-width);
+  }
+}
+
+/* ---- pulse ---- */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+/* ---- float — gentle floating motion ---- */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-12px);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/* Base animate-in: applies fadeInUp with optional --delay */
+.animate-in {
+  animation: fadeInUp 0.5s var(--ease-out) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+/* Stagger helpers — predefined delays for grid children */
+.animate-stagger-1 { --delay: 50ms; }
+.animate-stagger-2 { --delay: 100ms; }
+.animate-stagger-3 { --delay: 150ms; }
+.animate-stagger-4 { --delay: 200ms; }
+.animate-stagger-5 { --delay: 250ms; }
+.animate-stagger-6 { --delay: 300ms; }
+
+/* Named animation utilities */
+.animate-fade-in {
+  animation: fadeIn 0.4s var(--ease-smooth) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+.animate-fade-in-scale {
+  animation: fadeInScale 0.4s var(--ease-out) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+.animate-slide-in-up {
+  animation: slideInUp 0.5s var(--ease-out) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.4s var(--ease-out) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+.animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}

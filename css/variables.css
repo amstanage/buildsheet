@@ -1,0 +1,77 @@
+/* ============================================
+   BuildSheet — Design Tokens
+   Dark gaming aesthetic inspired by pinkslips.app
+
+   Fonts (Google Fonts):
+     - Rajdhani: semi-condensed, technical display headings
+     - Inter: clean modern body text
+     - JetBrains Mono: numbers, specs, monospaced data
+   ============================================ */
+
+:root {
+  /* Backgrounds — deep dark with cool undertones */
+  --bg-primary: #0d0d14;
+  --bg-secondary: #141420;
+  --bg-card: #1c1c2a;
+  --bg-card-hover: #222234;
+  --bg-surface: #252536;
+  --bg-overlay: rgba(13, 13, 20, 0.9);
+
+  /* Glassmorphism */
+  --glass-bg: rgba(20, 20, 32, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-blur: blur(20px);
+
+  /* Accent — electric cyan (gaming) */
+  --accent: #00c8ff;
+  --accent-glow: rgba(0, 200, 255, 0.15);
+  --accent-hover: #33d4ff;
+
+  /* Secondary accents for badges */
+  --badge-featured: #ff4d8d;    /* Hot pink for featured */
+  --badge-trending: #ff8c42;    /* Orange for trending */
+  --badge-new: #00e676;         /* Green for new */
+
+  /* Text */
+  --text-primary: #f0f0f5;
+  --text-secondary: #9898aa;
+  --text-dim: #5a5a70;
+  --text-accent: #00c8ff;
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-medium: rgba(255, 255, 255, 0.1);
+  --border-accent: rgba(0, 200, 255, 0.25);
+
+  /* Shadows */
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 20px rgba(0, 200, 255, 0.1);
+
+  /* Stat bar gradients */
+  --stat-power: linear-gradient(90deg, #00c8ff, #0066ff);
+  --stat-torque: linear-gradient(90deg, #ff6b35, #ff3d57);
+  --stat-weight: linear-gradient(90deg, #a855f7, #6d28d9);
+  --stat-handling: linear-gradient(90deg, #00e676, #00b0ff);
+  --stat-style: linear-gradient(90deg, #d4a843, #f59e0b);
+
+  /* Typography */
+  --font-display: 'Rajdhani', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Sizing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --nav-height: 64px;
+  --filter-height: 48px;
+  --max-width: 1320px;
+
+  /* Timing */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
